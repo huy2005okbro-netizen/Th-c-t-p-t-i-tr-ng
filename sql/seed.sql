@@ -1,4 +1,6 @@
 /* Run after schema.sql. Development-only fictional data; bcrypt hashes are placeholders. */
+SET ANSI_NULLS ON;
+SET QUOTED_IDENTIFIER ON;
 SET XACT_ABORT ON;
 BEGIN TRANSACTION;
 

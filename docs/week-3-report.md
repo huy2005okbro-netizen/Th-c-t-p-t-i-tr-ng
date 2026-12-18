@@ -27,4 +27,6 @@
 ## Kiểm tra thực tế
 
 - Đã kiểm tra nội dung T-SQL theo kiểu dữ liệu, ràng buộc và trình tự nghiệp vụ bằng rà soát tĩnh.
-- `sqlcmd` có trên máy nhưng chưa có cấu hình instance/database hay thông tin xác thực SQL Server. Chưa chạy được script trên database thử nghiệm. Khi có instance, dùng: `sqlcmd -S <server> -E -d ViecGanTest -i sql/schema.sql`, sau đó seed và verify theo thứ tự.
+- Ngày 18/12/2026 đã chạy thành công trên `tranhuy\\SQLEXPRESS` với Windows Authentication, database thử nghiệm `ViecGanTest`.
+- `schema.sql`, `seed.sql` và `verify.sql` chạy theo thứ tự. Verify trả về `4` tài khoản, `1` tin và `2` đề nghị; SQL Server hiển thị đủ `15` bảng nghiệp vụ.
+- `seed.sql` đặt rõ `ANSI_NULLS` và `QUOTED_IDENTIFIER` để tương thích filtered unique index của SQL Server.
