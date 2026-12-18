@@ -1,0 +1,6 @@
+<article class="job-card h-100 position-relative">
+  <div class="d-flex justify-content-between gap-3"><span class="badge badge-category"><%= job.category %></span><span class="badge <%= job.status === 'OPEN' ? 'badge-open' : 'badge-draft' %>"><%= job.status === 'OPEN' ? 'Đang mở' : 'Nháp' %></span></div>
+  <h3 class="h5 mt-3"><a class="text-decoration-none text-dark stretched-link" href="/jobs/<%= job.id %>"><%= job.title %></a></h3>
+  <p class="small text-secondary mb-3"><%= job.region %> · <%= job.schedule %></p>
+  <div class="d-flex align-items-center justify-content-between border-top pt-3"><span class="small text-secondary">Thù lao</span><strong class="text-primary"><%= formatMoney(job.reward) %></strong></div>
+</article>
